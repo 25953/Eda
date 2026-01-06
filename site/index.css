@@ -1,0 +1,37 @@
+  .footer {
+        z-index: -10;
+        --footer-background:#000000;
+        display:grid;
+        position: relative;
+        grid-area: footer;
+        min-height:12rem;
+        text-align: center;
+  }
+        .content {
+            z-index: 1;
+            display:grid;
+            background:var(--footer-background);
+            color:#B83E05;
+            font-size: 18px;
+        }
+    
+
+@keyframes bubble-size {
+    0%, 75% {
+        width:var(--size, 4rem);
+        height:var(--size, 4rem);
+    }
+    100% {
+        width:0rem;
+        height:0rem;
+    }
+}
+@keyframes bubble-move {
+    0% {
+        bottom:-4rem;
+    }
+    100% {
+        bottom:var(--distance, 10rem);
+    }
+}
+

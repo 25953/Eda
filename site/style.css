@@ -1,0 +1,311 @@
+/* Reset de estilos para elementos comuns */
+* {
+  margin: 0;
+  padding: 0;
+  outline: none;
+  border: none;
+  text-decoration: none;
+  box-sizing: border-box;
+  transition: 0.2s linear;
+  text-transform: capitalize;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Estilo geral do corpo */
+body {
+  background: orangered;
+  color: black;
+  text-align: center;
+}
+
+/* Estilo do rodapé */
+footer {
+  font-size: 28px;
+  background: black;
+  color: #fff;
+  text-align: center;
+  padding: 30px 0;
+  margin-top: auto;
+}
+
+/* Estilo do cabeçalho */
+.header {
+  background-color: black;
+  top: 0;
+  left: 0;
+  right: 0;
+  width: auto;
+  z-index: 1000;
+  padding: 1.5rem 8%;
+  display: flex;
+  align-items: center;
+  color: white;
+  justify-content: space-between;
+  text-align: center;
+}
+
+/* Estilo do logotipo no cabeçalho */
+.header .logo {
+  font-size: 27px;
+  font-weight: bolder;
+  color: #B83E05;
+  padding-right: 10px;
+  margin-right: 20rem;
+}
+
+.header .logo i {
+  color: #B83E05;
+  padding: 0.5rem;
+}
+
+/* Estilo dos links na barra de navegação */
+.header .navbar a {
+  font-size: 1.1rem;
+  margin: 0 1rem;
+  color: #B83E05;
+}
+
+/* Estilo dos links na barra de navegação ao passar o cursor */
+.header .navbar a:hover {
+  color: #B83E05;
+}
+
+/* Contêiner de botões */
+.btn-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+/* Estilo dos botões no contêiner */
+.btn-container button {
+  margin: 0 10px;
+}
+
+/* Estilo das tabelas */
+.tabelas {
+  background-color: rgb(239, 232, 232);
+  font-size: 18px;
+  color: black;
+  width: 80%;
+  margin-left: 100px;
+  margin-top: 100px;
+  height: 400px;
+}
+
+/* Estilo da caixa de informações */
+.info-box {
+  background-color: grey;
+  width: auto;
+  height: 1920px;
+  z-index: 1;
+  box-sizing: border-box;
+  position: fixed;
+  top: 800px;
+}
+
+/* Estilo dos botões personalizados */
+.custom-btn {
+  width: 130px;
+  height: 40px;
+  color: black;
+  border-radius: 5px;
+  padding: 10px 25px;
+  font-family: 'Lato', sans-serif;
+  font-weight: 500;
+  background: transparent;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative;
+  display: inline-block;
+  box-shadow: inset 2px 2px 2px 0px rgba(255, 255, 255, .5),
+    7px 7px 20px 0px rgba(0, 0, 0, .1),
+    4px 4px 5px 0px rgba(0, 0, 0, .1);
+  outline: none;
+}
+
+/* Estilo específico para botões com a classe btn-7 */
+.btn-7 {
+  background: white;
+  line-height: 42px;
+  padding: 0;
+  border: none;
+}
+
+.btn-7 span {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.btn-7:before,
+.btn-7:after {
+  position: absolute;
+  content: "";
+  right: 0;
+  bottom: 0;
+  background: black;
+  box-shadow:
+    -7px -7px 20px 0px rgba(255, 255, 255, .9),
+    -4px -4px 5px 0px rgba(255, 255, 255, .9),
+    7px 7px 20px 0px rgba(0, 0, 0, .2),
+    4px 4px 5px 0px rgba(0, 0, 0, .3);
+  transition: all 0.3s ease;
+}
+
+.btn-7:before {
+  height: 0%;
+  width: 2px;
+}
+
+.btn-7:after {
+  width: 0%;
+  height: 2px;
+}
+
+.btn-7:hover {
+  color: rgba(251, 75, 2, 1);
+  background: transparent;
+}
+
+.btn-7:hover:before {
+  height: 100%;
+}
+
+.btn-7:hover:after {
+  width: 100%;
+}
+
+.btn-7 span:before,
+.btn-7 span:after {
+  position: absolute;
+  content: "";
+  left: 0;
+  top: 0;
+  background: rgba(251, 75, 2, 1);
+  box-shadow:
+    -7px -7px 20px 0px rgba(255, 255, 255, .9),
+    -4px -4px 5px 0px rgba(255, 255, 255, .9),
+    7px 7px 20px 0px rgba(0, 0, 0, .2),
+    4px 4px 5px 0px rgba(0, 0, 0, .3);
+  transition: all 0.3s ease;
+}
+
+.btn-7 span:before {
+  width: 2px;
+  height: 0%;
+}
+
+.btn-7 span:after {
+  height: 2px;
+  width: 0%;
+}
+
+.btn-7 span:hover:before {
+  height: 100%;
+}
+
+.btn-7 span:hover:after {
+  width: 100%;
+}
+
+/* Estilo específico para botões com a classe btn-12 */
+.btn-12 {
+  position: relative;
+  right: 20px;
+}
+
+/* Estilo das tabelas com largura fixa */
+.table-fixed {
+  width: 100%;
+  background-color: #f3f3f3;
+}
+
+tbody {
+  height: 200px;
+  overflow-y: auto;
+  width: 100%;
+}
+
+thead, tbody, tr, td, th {
+  display: block;
+}
+
+thead tr th {
+  float: center;
+}
+
+/* Estilo dos cabeçalhos */
+.h1 {
+  font-size: 10px;
+}
+
+.h2 {
+  font-size: 30px;
+}
+
+/* Estilo da área pessoal */
+.areapessoal {
+  width: 1200px;
+  height: 550px;
+  margin-top: 180px;
+  z-index: -10;
+}
+
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .navbar {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .navbar a {
+    text-align: left;
+    padding: 10px 20px;
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .logo {
+    font-size: 1.2em;
+  }
+
+  .custom-btn {
+    padding: 8px 12px;
+  }
+
+  .footer {
+    padding: 20px;
+  }
+}
+
+/* Estilo da barra de navegação */
+.navbar {
+  display: flex;
+  gap: 10px;
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    width: 100%;
+  }
+}
+
+/* Reinício de box-sizing */
+* {
+  box-sizing: border-box;
+}
+
+
+
+
+
+
+
